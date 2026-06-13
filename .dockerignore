@@ -1,0 +1,32 @@
+# Ignore Python virtual environment and local packages
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local config and credentials
+.env
+.env.example
+
+# Ignore git metadata
+.git/
+.gitignore
+
+# Ignore IDE and editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore test and build caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Ignore documentation and metadata
+docs/
+ARCHITECTURE.md
+README.md
